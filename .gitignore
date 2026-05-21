@@ -1,0 +1,6 @@
+.venv/
+*.pem
+__pycache__/
+*.pyc
+.env
+python-3.11.9-amd64.exe
